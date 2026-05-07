@@ -1,0 +1,28 @@
+Here is a professional summary based on Daniel Santos's LinkedIn profile:
+
+---
+
+**Daniel Santos — Professional Summary**
+
+Daniel Santos is a Senior Data Engineer based in Recife, Pernambuco, Brazil, with over 8 years of experience in data engineering. He brings a strong programming foundation in Python and Scala, specializing in the design and implementation of high-performance streaming ingestion pipelines using technologies such as Apache Spark, Databricks, and Kafka. He is particularly skilled at building data products that enable efficient processing and analysis of large-scale streaming data across multi-cloud environments.
+
+**Experience Highlights:**
+- **GSTi** – Senior Data Engineer (Contract, Jan 2023 – Dec 2024, Remote/US): Worked with Data Engineering, PostgreSQL, and a broad set of related tools.
+- **Elastacloud** – Senior Data Engineer (Feb 2021 – Jan 2023, Remote/London): Implemented data pipelines using Databricks (Scala and Python) to process data from security software APIs such as Fireeye and CloudWatch, with skills spanning Azure Data Lake, Azure Data Factory, and 19+ other technologies.
+- **DQS Tecnologia** – Senior Data Engineer (Self-Employed, Jan 2014 – Feb 2021, Recife): Designed and implemented big data architectures and scalable Data Lake solutions.
+- **Niteo Informática** – Business Intelligence Specialist (Sep 2013 – Jul 2014, São Paulo): Worked in the stock exchange domain (BM&FBovespa) using Python.
+
+**Cloud & Technology Expertise:**
+On **AWS**: DynamoDB, RDS, Redshift, S3, Lambda, Glue, EventBridge, Kinesis, EMR, Apache Flink.
+On **Azure**: Azure SQL, Azure Data Lake, Azure Data Factory, Azure Databricks, Azure Event Hubs, Azure Synapse, Power BI, Azure Purview.
+
+**Top Skills:** Apache Spark, Scala, Python, Data Engineering, Big Data.
+
+**Education:** Bachelor's in Computer Science, Catholic University of Pernambuco (2005–2008).
+
+**Certifications:** Databricks Certified Associate Developer for Apache Spark 3.0 (Databricks), and Microsoft Certified: Azure Fundamentals (Microsoft).
+
+**Languages:** Portuguese (native), English (Professional working proficiency).
+
+
+Daniel is a well-rounded data engineering professional with deep expertise across the modern big data stack, cloud platforms, and real-time data processing — making him a strong candidate for senior roles in data-intensive environments.
